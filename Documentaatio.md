@@ -20,32 +20,45 @@ Ylläpitäjälle ei tarvitse tehdä kokonaan erillistä sovellusta. Kirjautumise
 
 Tietokannankin voisi pitää todella yksinkertaisena. Yksi users-taulu käyttäjille ja yksi maintenance_requests-taulu huoltopyynnöille. Huoltopyynnössä voisi olla esimerkiksi käyttäjän ID, otsikko, kuvaus, kategoria, asunto, tila ja luontipäivämäärä. 
 
-**Kohderyhmä**<br>
-Keskeiset ominaisuudet
+### Kohderyhmä<br>
+Tähän tekstiä.
 
-**Käyttäjät ja käyttötapaukset**<br>
-Käyttäjäroolit<br>
-Käyttötapaukset<br>
+### Keskeiset ominaisuudet
+Tähän tekstiä.
 
+## Käyttäjät ja käyttötapaukset<br>
+### Käyttäjäroolit<br>
+Tähän tekstiä.
+### Käyttötapaukset<br>
+Tähän tekstiä.
 
-**Vaatimukset**<br>
-Toiminnalliset vaatimukset<br>
-Muut vaatimukset<br>
+## Vaatimukset<br>
+### Toiminnalliset vaatimukset<br>
+Tähän tekstiä.
+### Muut vaatimukset<br>
+Tähän tekstiä.
 
-**Tekninen toteutus**<br>
-Teknologiat<br>
+## Tekninen toteutus<br>
+### Teknologiat<br>
 REACT, mongoDB, vite
-Arkkitehtuuri<br>
-Tietokanta ja integraatiot
+### Arkkitehtuuri<br>
+Tähän tekstiä.
+### Tietokanta ja integraatiot
+* mongoDB
 
-**Käyttöliittymä**<br>
-Näkymät<br>
-Käyttöliittymäkuvat
+## Käyttöliittymä<br>
+### Näkymät<br>
+Tähän tekstiä.
+### Käyttöliittymäkuvat
+Tähän tekstiä.
 
-**Testaus**<br>
-Testaus<br>
-Tulokset<br>
+## Testaus<br>
+### Testaus<br>
+Olisi hyvä, että testaus suoritetaan myös prosessien mukaisesti.
+### Tulokset<br>
+Tähän tekstiä.
 
-**Julkaisu ja ylläpito**<br>
+## Julkaisu ja ylläpito<br>
+### Julkaisu
 
-**Jatkokehitys**<br>
+## Jatkokehitys<br>
