@@ -1,4 +1,4 @@
-**## # Sovelluksen kuvaus**<br>
+**# Sovelluksen kuvaus**<br>
 Tarkoitus<br>
 
 Huoltopyyntösovellus voisi toimia tosi selkeästi niin, että siinä on kaksi käyttäjätyyppiä: asukas/käyttäjä ja huolto/ylläpitäjä. 
