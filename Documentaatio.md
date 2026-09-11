@@ -1,4 +1,4 @@
-**Sovelluksen kuvaus**<br>
+# **Sovelluksen kuvaus**<br>
 Tarkoitus<br>
 
 Huoltopyyntösovellus voisi toimia tosi selkeästi niin, että siinä on kaksi käyttäjätyyppiä: asukas/käyttäjä ja huolto/ylläpitäjä. 
@@ -39,6 +39,7 @@ Muut vaatimukset<br>
 
 **Tekninen toteutus**<br>
 Teknologiat<br>
+REACT, mongoDB, vite
 Arkkitehtuuri<br>
 Tietokanta ja integraatiot
 
