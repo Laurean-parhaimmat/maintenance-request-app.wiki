@@ -1,4 +1,4 @@
-#**Sovelluksen kuvaus**<br>
+**Sovelluksen kuvaus**<br>
 Tarkoitus<br>
 
 Huoltopyyntösovellus voisi toimia tosi selkeästi niin, että siinä on kaksi käyttäjätyyppiä: asukas/käyttäjä ja huolto/ylläpitäjä. 
@@ -25,31 +25,31 @@ Ylläpitäjälle ei tarvitse tehdä kokonaan erillistä sovellusta. Kirjautumise
 
 Tietokannankin voisi pitää todella yksinkertaisena. Yksi users-taulu käyttäjille ja yksi maintenance_requests-taulu huoltopyynnöille. Huoltopyynnössä voisi olla esimerkiksi käyttäjän ID, otsikko, kuvaus, kategoria, asunto, tila ja luontipäivämäärä. 
 
-Kohderyhmä<br>
+**Kohderyhmä**<br>
 Keskeiset ominaisuudet
 
-##Käyttäjät ja käyttötapaukset<br>
+**Käyttäjät ja käyttötapaukset**<br>
 Käyttäjäroolit<br>
 Käyttötapaukset<br>
 
 
-##Vaatimukset<br>
+**Vaatimukset**<br>
 Toiminnalliset vaatimukset<br>
 Muut vaatimukset<br>
 
-##Tekninen toteutus<br>
+**Tekninen toteutus**<br>
 Teknologiat<br>
 Arkkitehtuuri<br>
 Tietokanta ja integraatiot
 
-##Käyttöliittymä<br>
+**Käyttöliittymä**<br>
 Näkymät<br>
 Käyttöliittymäkuvat
 
-##Testaus<br>
+**Testaus**<br>
 Testaus<br>
 Tulokset<br>
 
-##Julkaisu ja ylläpito<br>
+**Julkaisu ja ylläpito**<br>
 
-##Jatkokehitys<br>
+**Jatkokehitys**<br>
