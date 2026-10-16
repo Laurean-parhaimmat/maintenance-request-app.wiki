@@ -1,1 +1,1 @@
-Welcome to the SovellusKehitys-Projekti wiki!
+Welcome to the wiki of Maintenance Request App.
