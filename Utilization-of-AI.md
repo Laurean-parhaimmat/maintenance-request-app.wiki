@@ -1,4 +1,3 @@
-
 # Use of Artificial Intelligence
 
 This page documents how AI-powered tools were used during the development of the Maintenance Request Application.
@@ -52,9 +51,14 @@ Its uses included:
 
 ### Codex CLI
 
-Codex CLI was included among the AI-powered development tools used during the project.
+Codex CLI was used for general-purpose development.
 
-Its specific tasks and contributions have not been separately documented in this version of the Wiki.
+Its uses included:
+
+- **Troubleshooting:** Helping investigate errors and technical issues encountered during development.
+- **Code generation:** Providing code and implementation examples with additional notes ie. best practices.
+- **Technical assistance:** Supporting technical problem-solving and implementation decisions.
+- **Documentation:** Helping create and improve explanatory project documentation.
 
 ### Figma Make
 
@@ -62,7 +66,7 @@ Figma Make was used specifically for **user interface (UI) development**.
 
 It supported the creation and development of user-interface concepts and layouts for the application.
 
-Its documented role was focused on the application's visual interface rather than backend implementation, database operations, or deployment configuration.
+Its documented role was focused on the application's visual interface rather than backend implementation, database operations, or deployment configuration. Figma Make provided boilerplate code to some components.
 
 ## Scope of AI Assistance
 
