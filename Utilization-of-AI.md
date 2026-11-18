@@ -74,12 +74,11 @@ The following table summarizes the documented use of AI tools throughout the pro
 
 | Development Area | Tools Used |
 | --- | --- |
-| Troubleshooting | ChatGPT, Microsoft Copilot, Gemini |
-| Code generation | ChatGPT, Microsoft Copilot, Gemini |
-| Technical problem-solving | ChatGPT, Microsoft Copilot, Gemini |
-| Documentation | ChatGPT, Microsoft Copilot, Gemini |
+| Troubleshooting | ChatGPT, Microsoft Copilot, Gemini. Codex CLI |
+| Code generation | ChatGPT, Microsoft Copilot, Gemini, Codex CLI |
+| Technical problem-solving | ChatGPT, Microsoft Copilot, Gemini, Codex CLI |
+| Documentation | ChatGPT, Microsoft Copilot, Gemini, Codex CLI |
 | UI development | Figma Make |
-| Additional AI tooling | Codex CLI |
 
 ## Human Review and Responsibility
 
