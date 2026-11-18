@@ -95,5 +95,3 @@ The final application represents the team's implementation and development decis
 This page documents the AI tools and their known purposes during the project.
 
 It does not claim that every tool was used for every development task, nor does it provide per-feature or per-commit attribution.
-
-The specific contributions of Codex CLI have not yet been itemized and can be documented further if needed.
