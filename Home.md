@@ -22,6 +22,8 @@ The application allows residents to report and track maintenance issues, while m
 
 The frontend is deployed as a Render Static Site. The backend is deployed separately as a Render Web Service, and the database is hosted on MongoDB Atlas.
 
+> **Language:** The current MVP supports Finnish only. The application interface is entirely in Finnish.
+
 ## Application overview
 
 The application supports this basic workflow:
