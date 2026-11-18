@@ -15,6 +15,7 @@ The application allows residents to report and track maintenance issues, while m
 - [[Development and Testing]] — project structure, scripts, and code quality
 - [[Deployment]] — production services and configuration
 - [[Technology Stack]] — technologies used in the application
+- [[Utilization of AI]] - AI tools used in the development of the application
 
 ## Live application
 
